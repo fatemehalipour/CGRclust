@@ -1,3 +1,5 @@
+
+
 # CGRclust: Chaos Game Representation for Twin Contrastive  Clustering of Unlabelled DNA Sequences
 
 ## Overview
@@ -14,7 +16,7 @@
 ## Installation
 
 ```bash
-git clone https://github.com/yourgithubusername/CGRclust.git
+git clone https://github.com/fatemehalipour/CGRclust.git
 cd CGRclust
 pip install -r requirements.txt
 ```
